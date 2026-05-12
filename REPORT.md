@@ -129,6 +129,8 @@ actual_1y_return = stock_price_1y_later / stock_price_at_date - 1
 
 This is not meant to be a high-frequency strategy. It is more like a quarterly rebalance screen. At each real calendar quarter, the qualifying stocks are put into an equal-weight basket and held for one year.
 
+Another way to think about this, is that I run 4 seperate portfolios. One for each Quarter, and I rebalance that portfolio every year. So at any given time, I have 4 baskets running independent of each other. Rebalancing of excess cash throughout each of these portfolios is up to you. FOr me personally, if the basket I'm rebalancing at the year mark of that quarter has more cash than the other 3 currently running, I'll take that excess cash and store it for those baskets for the next time I need to use them. I do not care if the same stock exists in more than one basket. 
+
 ---
 
 ## 5. Methodology
@@ -147,6 +149,8 @@ One important detail is that I group by **real calendar quarter**, not by the co
 So the relevant unit is:
 
 > “What stocks passed the screen in this real calendar quarter, and how did that equal-weight basket perform over the next year?”
+
+Something interesting to note: I get new data not when the quarters end, but when they report. However, the future estimated data is updated once I get that report. Therefore, while in this cute report with hindsight we buy them all at the price at the end of the quarter and all at once, in real life it's not necessarily like that. In real life I will cash out the stocks of that basket once their year of holding is up, or they have reached their bullish-case target (higher than my 25 multiplier - generally 30-35X depending on revenue growth). I will then put 10% of that cash in a stock that fits the bill. This can mean that it could be a dip in a stock that didn't fit the analysis I created, or that the stocks that are in this analysis have already recovered by their report date and therefore even if they show up cleanly here - in real life I wouldn't get them. However, anecdotally, I can say confidently that I've used up all 10 of my stocks every single quarter since I started this investing method in 2021. There are oftentimes MORE than 10 stocks that fit the screen during the 3 months of the quarter, and so being patient and snagging them up when they pass the screen is part of the game. 
 
 ---
 
@@ -179,6 +183,24 @@ The main thing I take from this is not that every stock in the basket works. The
 
 The chart below shows the screened basket, SPY, and QQQ for each real calendar-quarter basket. Each point is the one-year forward return from that quarter.
 
+| Quarter | Picks | Basket 1Y Return | SPY | QQQ | vs SPY | vs QQQ |
+|---|---:|---:|---:|---:|---:|---:|
+| 2021Q4 | 1 | 11.7% | -18.5% | -33.0% | +30.2pp | +44.7pp |
+| 2022Q1 | 43 | 2.1% | -7.9% | -11.5% | +10.0pp | +13.6pp |
+| 2022Q2 | 44 | 23.9% | 15.7% | 26.6% | +8.2pp | -2.7pp |
+| 2022Q3 | 44 | 27.3% | 20.9% | 35.1% | +6.4pp | -7.8pp |
+| 2022Q4 | 31 | 30.8% | 24.3% | 50.3% | +6.5pp | -19.5pp |
+| 2023Q1 | 19 | 33.6% | 28.9% | 40.5% | +4.7pp | -6.9pp |
+| 2023Q2 | 12 | 45.2% | 24.6% | 31.5% | +20.6pp | +13.7pp |
+| 2023Q3 | 17 | 53.0% | 34.7% | 35.0% | +18.3pp | +18.0pp |
+| 2023Q4 | 9 | 102.2% | 26.6% | 28.5% | +75.6pp | +73.7pp |
+| 2024Q1 | 9 | 50.1% | 9.6% | 7.2% | +40.5pp | +43.0pp |
+| 2024Q2 | 9 | 47.2% | 14.7% | 15.1% | +32.5pp | +32.1pp |
+| 2024Q3 | 11 | 99.8% | 17.5% | 23.5% | +82.3pp | +76.3pp |
+| 2024Q4 | 15 | 80.2% | 17.5% | 20.8% | +62.7pp | +59.4pp |
+| 2025Q1 | 15 | 141.2% | 17.1% | 22.8% | +124.1pp | +118.4pp |
+
+
 ![Quarterly basket vs SPY and QQQ](assets/01_quarterly_basket_vs_spy_qqq_line.png)
 
 A few things stand out:
@@ -187,6 +209,15 @@ A few things stand out:
 2. It beat SPY in every quarter.
 3. It beat QQQ in most quarters, but not all of them.
 4. QQQ was hard to beat in some 2022–2023 windows because large-cap tech rebounded very strongly.
+
+| Year | Quarters | Total Picks | Avg Basket Return | Avg SPY | Avg QQQ | Avg vs SPY | Avg vs QQQ |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 2021 | 1 | 1 | 11.7% | -18.5% | -33.0% | +30.2pp | +44.7pp |
+| 2022 | 4 | 162 | 21.0% | 13.3% | 25.1% | +7.8pp | -4.1pp |
+| 2023 | 4 | 57 | 58.5% | 28.7% | 33.9% | +29.8pp | +24.6pp |
+| 2024 | 4 | 44 | 69.3% | 14.8% | 16.6% | +54.5pp | +52.7pp |
+| 2025 | 1 | 15 | 141.2% | 17.1% | 22.8% | +124.1pp | +118.4pp |
+
 
 The grouped bar version shows the same result in a slightly more direct way.
 
@@ -325,6 +356,8 @@ The main takeaway is:
 
 That is a much more believable finding, and honestly a more useful one.
 
+Final note: As noted above - I've been running this screen, or a version of this screen, for almost 5 years now. It has outperformed both the S&P and the QQQ every single year. While I did not get the amazing returns shown in this report - I did not get far from it. Last year (2025), for instance, this report claims that I should've made between 80-140%. I can confidently say I did not make 140% (at least I don't think I did. Might need to double check to make sure...). Now this is due to hindsight, perfect entries, and of course - my own faults. Anybody who sees a stock move 100% will take some profits (I think). I also explained earlier that I don't hold for an entire year - I'll take profit at the 'bullish' target. and for many of these stocks that target is around 50-60% upside which is much closer to my long-term average of around 40% per year. Basically, I'm not perfect, and even though this report is showing I could have performed better - I will accept that I'm not perfect and that mistakes will be made. I used this mostly as a proof-of-concept of my investing strategy. 
+
 ---
 
 ## Future Work
@@ -339,6 +372,6 @@ The next steps I would want to test are:
 6. Run the same screen on out-of-sample future data.
 7. Test whether excluding Energy improves stability.
 8. Test whether a gross margin or operating margin floor improves results.
-9. Build a live version of the screener using current prices and current analyst estimates.
+9. Run a full backtest of the baskets chosen in this report and show alpha, beta, sharpe, and any other interesting metrics. 
 
 The most important future test is live forward testing. Historical backtests can look good for accidental reasons. A live tracker would be the best way to see whether the screen continues to identify useful candidates going forward.
