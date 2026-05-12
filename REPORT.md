@@ -96,6 +96,14 @@ adjusted operating income = operating income - max(other operating revenue, 0)
 
 The reason is that some companies can show positive operating income because of one-off “other” operating income. In actual investing, I generally care more about the core business being profitable. For most companies this adjustment does not change much, but it prevents a few edge cases from sneaking into the screen.
 
+### Price Target Calculation
+
+```text
+Price Target = ((Adjusted Estimated 4Q Forward Income)*25 + Net Cash)/(Shares outstanding)
+```
+I decided to use real wall street estimates becuase that is how I've been doing it for the past few years. I cannot use actual future revenues and incomes because that is too much forward looking data, and is unusable for me in real life. My 25 multiplier is the rough average of the S&P500 historical PE ratio. 
+
+
 ---
 
 ## 4. Screen Definition
